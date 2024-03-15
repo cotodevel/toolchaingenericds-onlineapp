@@ -43,6 +43,7 @@ USA
 #include "nds_cp15_misc.h"
 #include "fatfslayerTGDS.h"
 #include "spitscTGDS.h"
+#include "loader.h"
 
 // Includes
 #include "WoopsiTemplate.h"
